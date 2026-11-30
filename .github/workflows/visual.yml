@@ -16,7 +16,7 @@ permissions: {}
 jobs:
   compare:
     if: github.event.action != 'labeled'
-    uses: aedis-build/aedis-platform/.github/workflows/visual-regression.yml@4d715640b144e85e962c5cb6e0ab77631f4f8464 # v4.1.1
+    uses: aedis-build/aedis-platform/.github/workflows/visual-regression.yml@4ef6f161736242ebdab8d3d6e754615eb881f123 # v4.1.4
     permissions:
       contents: read
     with:
@@ -26,7 +26,7 @@ jobs:
 
   baselines:
     if: github.event.action == 'labeled' && github.event.label.name == 'update-visual-baselines'
-    uses: aedis-build/aedis-platform/.github/workflows/visual-regression.yml@4d715640b144e85e962c5cb6e0ab77631f4f8464 # v4.1.1
+    uses: aedis-build/aedis-platform/.github/workflows/visual-regression.yml@4ef6f161736242ebdab8d3d6e754615eb881f123 # v4.1.4
     permissions:
       contents: read
     with:
